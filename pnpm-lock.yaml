@@ -32,6 +32,7 @@ overrides:
   serialize-javascript@<7.1.3: ^7.1.3
   smol-toml@1: ^1.9.0
   source-map-js@1: ^1.2.2
+  terser@5: ^5.51.3
   webpack@5: ^5.104.1
   ws@8: ^8.21.0
   yaml@1: ^1.10.3
@@ -263,7 +264,7 @@ importers:
         version: 1.167.46
       '@tanstack/router-vite-plugin':
         specifier: ^1.167.48
-        version: 1.167.48(@rspack/core@1.4.11(@emnapi/core@1.11.2)(@emnapi/runtime@1.11.2)(@swc/helpers@0.5.23))(@tanstack/react-router@1.170.46(react-dom@19.0.0(react@19.0.0))(react@19.0.0))(esbuild@0.27.2)(rollup@4.67.4)(vite@7.3.7(@types/node@24.3.0)(jiti@2.7.0)(less@4.4.1)(sass-embedded@1.90.0)(sass@1.90.0)(terser@5.43.1)(tsx@4.21.0)(yaml@2.9.0))
+        version: 1.167.48(@rspack/core@1.4.11(@emnapi/core@1.11.2)(@emnapi/runtime@1.11.2)(@swc/helpers@0.5.23))(@tanstack/react-router@1.170.46(react-dom@19.0.0(react@19.0.0))(react@19.0.0))(esbuild@0.27.2)(rollup@4.67.4)(vite@7.3.7(@types/node@24.3.0)(jiti@2.7.0)(less@4.4.1)(sass-embedded@1.90.0)(sass@1.90.0)(tsx@4.21.0)(yaml@2.9.0))
       '@testing-library/jest-dom':
         specifier: ^6.1.0
         version: 6.8.0
@@ -293,7 +294,7 @@ importers:
         version: 8.40.0(eslint@9.34.0(jiti@2.7.0))(typescript@5.9.2)
       '@vitejs/plugin-react':
         specifier: ^4.3.0
-        version: 4.7.0(vite@7.3.7(@types/node@24.3.0)(jiti@2.7.0)(less@4.4.1)(sass-embedded@1.90.0)(sass@1.90.0)(terser@5.43.1)(tsx@4.21.0)(yaml@2.9.0))
+        version: 4.7.0(vite@7.3.7(@types/node@24.3.0)(jiti@2.7.0)(less@4.4.1)(sass-embedded@1.90.0)(sass@1.90.0)(tsx@4.21.0)(yaml@2.9.0))
       '@vitest/coverage-v8':
         specifier: ^4.1.12
         version: 4.1.12(vitest@4.1.12)
@@ -323,13 +324,13 @@ importers:
         version: 5.9.2
       vite:
         specifier: ^7.3.7
-        version: 7.3.7(@types/node@24.3.0)(jiti@2.7.0)(less@4.4.1)(sass-embedded@1.90.0)(sass@1.90.0)(terser@5.43.1)(tsx@4.21.0)(yaml@2.9.0)
+        version: 7.3.7(@types/node@24.3.0)(jiti@2.7.0)(less@4.4.1)(sass-embedded@1.90.0)(sass@1.90.0)(tsx@4.21.0)(yaml@2.9.0)
       vite-tsconfig-paths:
         specifier: ^5.1.0
-        version: 5.1.4(typescript@5.9.2)(vite@7.3.7(@types/node@24.3.0)(jiti@2.7.0)(less@4.4.1)(sass-embedded@1.90.0)(sass@1.90.0)(terser@5.43.1)(tsx@4.21.0)(yaml@2.9.0))
+        version: 5.1.4(typescript@5.9.2)(vite@7.3.7(@types/node@24.3.0)(jiti@2.7.0)(less@4.4.1)(sass-embedded@1.90.0)(sass@1.90.0)(tsx@4.21.0)(yaml@2.9.0))
       vitest:
         specifier: ^4.1.12
-        version: 4.1.12(@types/node@24.3.0)(@vitest/coverage-v8@4.1.12)(jsdom@20.0.3)(vite@7.3.7(@types/node@24.3.0)(jiti@2.7.0)(less@4.4.1)(sass-embedded@1.90.0)(sass@1.90.0)(terser@5.43.1)(tsx@4.21.0)(yaml@2.9.0))
+        version: 4.1.12(@types/node@24.3.0)(@vitest/coverage-v8@4.1.12)(jsdom@20.0.3)(vite@7.3.7(@types/node@24.3.0)(jiti@2.7.0)(less@4.4.1)(sass-embedded@1.90.0)(sass@1.90.0)(tsx@4.21.0)(yaml@2.9.0))
 
   packages/analysis-engine:
     dependencies:
@@ -342,7 +343,7 @@ importers:
         version: 5.9.2
       vitest:
         specifier: ^4.1.12
-        version: 4.1.12(@types/node@24.3.0)(@vitest/coverage-v8@4.1.12)(jsdom@20.0.3)(vite@7.3.7(@types/node@24.3.0)(jiti@2.7.0)(less@4.4.1)(sass-embedded@1.90.0)(sass@1.90.0)(terser@5.43.1)(tsx@4.21.0)(yaml@2.9.0))
+        version: 4.1.12(@types/node@24.3.0)(@vitest/coverage-v8@4.1.12)(jsdom@20.0.3)(vite@7.3.7(@types/node@24.3.0)(jiti@2.7.0)(less@4.4.1)(sass-embedded@1.90.0)(sass@1.90.0)(tsx@4.21.0)(yaml@2.9.0))
 
   packages/types:
     dependencies:
@@ -358,7 +359,7 @@ importers:
         version: 5.9.2
       vitest:
         specifier: ^4.1.12
-        version: 4.1.12(@types/node@24.3.0)(@vitest/coverage-v8@4.1.12)(jsdom@20.0.3)(vite@7.3.7(@types/node@24.3.0)(jiti@2.7.0)(less@4.4.1)(sass-embedded@1.90.0)(sass@1.90.0)(terser@5.43.1)(tsx@4.21.0)(yaml@2.9.0))
+        version: 4.1.12(@types/node@24.3.0)(@vitest/coverage-v8@4.1.12)(jsdom@20.0.3)(vite@7.3.7(@types/node@24.3.0)(jiti@2.7.0)(less@4.4.1)(sass-embedded@1.90.0)(sass@1.90.0)(tsx@4.21.0)(yaml@2.9.0))
 
   packages/ui-components:
     dependencies:
@@ -1349,9 +1350,6 @@ packages:
   '@jridgewell/resolve-uri@3.1.2':
     resolution: {integrity: sha512-bRISgCIjP20/tbWSPWMEi54QVPRZExkuD9lJL+UIxUKtwVJA8wW1Trb1jMs1RFXo1CBTNZ/5hpC9QvmKWdopKw==}
     engines: {node: '>=6.0.0'}
-
-  '@jridgewell/source-map@0.3.11':
-    resolution: {integrity: sha512-ZMp1V8ZFcPG5dIWnQLr3NSI1MiCU7UETdS/A0G8V/XWHvJv3ZsFqutJn1Y5RPmAPX6F3BiE397OqveU/9NCuIA==}
 
   '@jridgewell/sourcemap-codec@1.5.5':
     resolution: {integrity: sha512-cYQ9310grqxueWbl+WuIUIaiUaDcj7WOq5fVhEljNVgRfOUhY9fy2zTvfoqWsnebh8Sl70VScFbICvJnLKB0Og==}
@@ -3253,9 +3251,6 @@ packages:
     resolution: {integrity: sha512-/rFeCpNJQbhSZjGVwO9RFV3xPqbnERS8MmIQzCtD/zl6gpJuV/bMLuN92oG3F7d8oDEHHRrujSXNUr8fpjntKw==}
     engines: {node: '>=18'}
 
-  commander@2.20.3:
-    resolution: {integrity: sha512-GpVkmM8vF2vQUkj2LvZmD35JxeJOLCwJ9cUkugyk2nuhbv3+mJvpLYYt+0+USMxE+oj+ey/lJEnhZw75x/OMcQ==}
-
   commander@4.1.1:
     resolution: {integrity: sha512-NOKm8xhkzAjzFx8B2v5OAHT+u5pRQc2UCa2Vq9jYL/31o2wi9mxBA7LIFs3sV5VSC49z6pEhfbMULvShKj26WA==}
     engines: {node: '>= 6'}
@@ -4063,6 +4058,7 @@ packages:
   image-size@0.5.5:
     resolution: {integrity: sha512-6TDAlDPZxUFCv+fuOkIoXT/V/f3Qbq8e37p+YOiYrUv3v9cc3/6x78VdfPgFVaB9dZYeLUfKgHRebpkm/oP2VQ==}
     engines: {node: '>=0.10.0'}
+    deprecated: Please migrate to image-size@2.x
     hasBin: true
 
   immutable@5.1.9:
@@ -5466,11 +5462,6 @@ packages:
     resolution: {integrity: sha512-ujeqbceABgwMZxEJnk2HDY2DlnUZ+9oEcb1KzTVfYHio0UE6dG71n60d8D2I4qNvleWrrXpmjpt7vZeF1LnMZQ==}
     engines: {node: '>=6'}
 
-  terser@5.43.1:
-    resolution: {integrity: sha512-+6erLbBm0+LROX2sPXlUYx/ux5PyE9K/a92Wrt6oA+WDAoFTdpHE5tCYCI5PNzq2y8df4rA+QgHLJuR4jNymsg==}
-    engines: {node: '>=10'}
-    hasBin: true
-
   thenify-all@1.6.0:
     resolution: {integrity: sha512-RNxQH/qI8/t3thXJDwcstUO4zeqo64+Uy/+sNVRBx4Xn2OX+OZ9oP+iJnNFqplFra2ZUVeKCSa2oVWi3T4uVmA==}
     engines: {node: '>=0.8'}
@@ -5718,7 +5709,7 @@ packages:
       sass-embedded: ^1.70.0
       stylus: '>=0.54.8'
       sugarss: ^5.0.0
-      terser: ^5.16.0
+      terser: ^5.51.3
       tsx: ^4.8.1
       yaml: ^2.8.3
     peerDependenciesMeta:
@@ -7008,12 +6999,6 @@ snapshots:
 
   '@jridgewell/resolve-uri@3.1.2': {}
 
-  '@jridgewell/source-map@0.3.11':
-    dependencies:
-      '@jridgewell/gen-mapping': 0.3.13
-      '@jridgewell/trace-mapping': 0.3.31
-    optional: true
-
   '@jridgewell/sourcemap-codec@1.5.5': {}
 
   '@jridgewell/trace-mapping@0.3.31':
@@ -8155,7 +8140,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@tanstack/router-plugin@1.168.48(@rspack/core@1.4.11(@emnapi/core@1.11.2)(@emnapi/runtime@1.11.2)(@swc/helpers@0.5.23))(@tanstack/react-router@1.170.46(react-dom@19.0.0(react@19.0.0))(react@19.0.0))(esbuild@0.27.2)(rollup@4.67.4)(vite@7.3.7(@types/node@24.3.0)(jiti@2.7.0)(less@4.4.1)(sass-embedded@1.90.0)(sass@1.90.0)(terser@5.43.1)(tsx@4.21.0)(yaml@2.9.0))':
+  '@tanstack/router-plugin@1.168.48(@rspack/core@1.4.11(@emnapi/core@1.11.2)(@emnapi/runtime@1.11.2)(@swc/helpers@0.5.23))(@tanstack/react-router@1.170.46(react-dom@19.0.0(react@19.0.0))(react@19.0.0))(esbuild@0.27.2)(rollup@4.67.4)(vite@7.3.7(@types/node@24.3.0)(jiti@2.7.0)(less@4.4.1)(sass-embedded@1.90.0)(sass@1.90.0)(tsx@4.21.0)(yaml@2.9.0))':
     dependencies:
       '@babel/core': 7.29.7
       '@babel/template': 7.29.7
@@ -8164,11 +8149,11 @@ snapshots:
       '@tanstack/router-generator': 1.167.46
       '@tanstack/router-utils': 1.162.4
       chokidar: 5.0.0
-      unplugin: 3.7.0(@rspack/core@1.4.11(@emnapi/core@1.11.2)(@emnapi/runtime@1.11.2)(@swc/helpers@0.5.23))(esbuild@0.27.2)(rollup@4.67.4)(vite@7.3.7(@types/node@24.3.0)(jiti@2.7.0)(less@4.4.1)(sass-embedded@1.90.0)(sass@1.90.0)(terser@5.43.1)(tsx@4.21.0)(yaml@2.9.0))
+      unplugin: 3.7.0(@rspack/core@1.4.11(@emnapi/core@1.11.2)(@emnapi/runtime@1.11.2)(@swc/helpers@0.5.23))(esbuild@0.27.2)(rollup@4.67.4)(vite@7.3.7(@types/node@24.3.0)(jiti@2.7.0)(less@4.4.1)(sass-embedded@1.90.0)(sass@1.90.0)(tsx@4.21.0)(yaml@2.9.0))
       zod: 4.6.7
     optionalDependencies:
       '@tanstack/react-router': 1.170.46(react-dom@19.0.0(react@19.0.0))(react@19.0.0)
-      vite: 7.3.7(@types/node@24.3.0)(jiti@2.7.0)(less@4.4.1)(sass-embedded@1.90.0)(sass@1.90.0)(terser@5.43.1)(tsx@4.21.0)(yaml@2.9.0)
+      vite: 7.3.7(@types/node@24.3.0)(jiti@2.7.0)(less@4.4.1)(sass-embedded@1.90.0)(sass@1.90.0)(tsx@4.21.0)(yaml@2.9.0)
     transitivePeerDependencies:
       - '@farmfe/core'
       - '@rspack/core'
@@ -8192,9 +8177,9 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@tanstack/router-vite-plugin@1.167.48(@rspack/core@1.4.11(@emnapi/core@1.11.2)(@emnapi/runtime@1.11.2)(@swc/helpers@0.5.23))(@tanstack/react-router@1.170.46(react-dom@19.0.0(react@19.0.0))(react@19.0.0))(esbuild@0.27.2)(rollup@4.67.4)(vite@7.3.7(@types/node@24.3.0)(jiti@2.7.0)(less@4.4.1)(sass-embedded@1.90.0)(sass@1.90.0)(terser@5.43.1)(tsx@4.21.0)(yaml@2.9.0))':
+  '@tanstack/router-vite-plugin@1.167.48(@rspack/core@1.4.11(@emnapi/core@1.11.2)(@emnapi/runtime@1.11.2)(@swc/helpers@0.5.23))(@tanstack/react-router@1.170.46(react-dom@19.0.0(react@19.0.0))(react@19.0.0))(esbuild@0.27.2)(rollup@4.67.4)(vite@7.3.7(@types/node@24.3.0)(jiti@2.7.0)(less@4.4.1)(sass-embedded@1.90.0)(sass@1.90.0)(tsx@4.21.0)(yaml@2.9.0))':
     dependencies:
-      '@tanstack/router-plugin': 1.168.48(@rspack/core@1.4.11(@emnapi/core@1.11.2)(@emnapi/runtime@1.11.2)(@swc/helpers@0.5.23))(@tanstack/react-router@1.170.46(react-dom@19.0.0(react@19.0.0))(react@19.0.0))(esbuild@0.27.2)(rollup@4.67.4)(vite@7.3.7(@types/node@24.3.0)(jiti@2.7.0)(less@4.4.1)(sass-embedded@1.90.0)(sass@1.90.0)(terser@5.43.1)(tsx@4.21.0)(yaml@2.9.0))
+      '@tanstack/router-plugin': 1.168.48(@rspack/core@1.4.11(@emnapi/core@1.11.2)(@emnapi/runtime@1.11.2)(@swc/helpers@0.5.23))(@tanstack/react-router@1.170.46(react-dom@19.0.0(react@19.0.0))(react@19.0.0))(esbuild@0.27.2)(rollup@4.67.4)(vite@7.3.7(@types/node@24.3.0)(jiti@2.7.0)(less@4.4.1)(sass-embedded@1.90.0)(sass@1.90.0)(tsx@4.21.0)(yaml@2.9.0))
     transitivePeerDependencies:
       - '@farmfe/core'
       - '@rsbuild/core'
@@ -8531,7 +8516,7 @@ snapshots:
       '@typescript-eslint/types': 8.40.0
       eslint-visitor-keys: 4.2.1
 
-  '@vitejs/plugin-react@4.7.0(vite@7.3.7(@types/node@24.3.0)(jiti@2.7.0)(less@4.4.1)(sass-embedded@1.90.0)(sass@1.90.0)(terser@5.43.1)(tsx@4.21.0)(yaml@2.9.0))':
+  '@vitejs/plugin-react@4.7.0(vite@7.3.7(@types/node@24.3.0)(jiti@2.7.0)(less@4.4.1)(sass-embedded@1.90.0)(sass@1.90.0)(tsx@4.21.0)(yaml@2.9.0))':
     dependencies:
       '@babel/core': 7.29.7
       '@babel/plugin-transform-react-jsx-self': 7.27.1(@babel/core@7.29.7)
@@ -8539,7 +8524,7 @@ snapshots:
       '@rolldown/pluginutils': 1.0.0-beta.27
       '@types/babel__core': 7.20.5
       react-refresh: 0.17.0
-      vite: 7.3.7(@types/node@24.3.0)(jiti@2.7.0)(less@4.4.1)(sass-embedded@1.90.0)(sass@1.90.0)(terser@5.43.1)(tsx@4.21.0)(yaml@2.9.0)
+      vite: 7.3.7(@types/node@24.3.0)(jiti@2.7.0)(less@4.4.1)(sass-embedded@1.90.0)(sass@1.90.0)(tsx@4.21.0)(yaml@2.9.0)
     transitivePeerDependencies:
       - supports-color
 
@@ -8555,7 +8540,7 @@ snapshots:
       obug: 2.2.1
       std-env: 4.3.0
       tinyrainbow: 3.2.0
-      vitest: 4.1.12(@types/node@24.3.0)(@vitest/coverage-v8@4.1.12)(jsdom@20.0.3)(vite@7.3.7(@types/node@24.3.0)(jiti@2.7.0)(less@4.4.1)(sass-embedded@1.90.0)(sass@1.90.0)(terser@5.43.1)(tsx@4.21.0)(yaml@2.9.0))
+      vitest: 4.1.12(@types/node@24.3.0)(@vitest/coverage-v8@4.1.12)(jsdom@20.0.3)(vite@7.3.7(@types/node@24.3.0)(jiti@2.7.0)(less@4.4.1)(sass-embedded@1.90.0)(sass@1.90.0)(tsx@4.21.0)(yaml@2.9.0))
 
   '@vitest/expect@4.1.12':
     dependencies:
@@ -8566,13 +8551,13 @@ snapshots:
       chai: 6.3.0
       tinyrainbow: 3.2.0
 
-  '@vitest/mocker@4.1.12(vite@7.3.7(@types/node@24.3.0)(jiti@2.7.0)(less@4.4.1)(sass-embedded@1.90.0)(sass@1.90.0)(terser@5.43.1)(tsx@4.21.0)(yaml@2.9.0))':
+  '@vitest/mocker@4.1.12(vite@7.3.7(@types/node@24.3.0)(jiti@2.7.0)(less@4.4.1)(sass-embedded@1.90.0)(sass@1.90.0)(tsx@4.21.0)(yaml@2.9.0))':
     dependencies:
       '@vitest/spy': 4.1.12
       estree-walker: 3.0.3
       magic-string: 0.30.21
     optionalDependencies:
-      vite: 7.3.7(@types/node@24.3.0)(jiti@2.7.0)(less@4.4.1)(sass-embedded@1.90.0)(sass@1.90.0)(terser@5.43.1)(tsx@4.21.0)(yaml@2.9.0)
+      vite: 7.3.7(@types/node@24.3.0)(jiti@2.7.0)(less@4.4.1)(sass-embedded@1.90.0)(sass@1.90.0)(tsx@4.21.0)(yaml@2.9.0)
 
   '@vitest/pretty-format@4.1.12':
     dependencies:
@@ -9004,9 +8989,6 @@ snapshots:
       delayed-stream: 1.0.0
 
   commander@13.1.0: {}
-
-  commander@2.20.3:
-    optional: true
 
   commander@4.1.1: {}
 
@@ -11480,14 +11462,6 @@ snapshots:
       inherits: 2.0.4
       readable-stream: 3.6.2
 
-  terser@5.43.1:
-    dependencies:
-      '@jridgewell/source-map': 0.3.11
-      acorn: 8.15.0
-      commander: 2.20.3
-      source-map-support: 0.5.21
-    optional: true
-
   thenify-all@1.6.0:
     dependencies:
       thenify: 3.3.1
@@ -11630,7 +11604,7 @@ snapshots:
   universalify@0.2.0:
     optional: true
 
-  unplugin@3.7.0(@rspack/core@1.4.11(@emnapi/core@1.11.2)(@emnapi/runtime@1.11.2)(@swc/helpers@0.5.23))(esbuild@0.27.2)(rollup@4.67.4)(vite@7.3.7(@types/node@24.3.0)(jiti@2.7.0)(less@4.4.1)(sass-embedded@1.90.0)(sass@1.90.0)(terser@5.43.1)(tsx@4.21.0)(yaml@2.9.0)):
+  unplugin@3.7.0(@rspack/core@1.4.11(@emnapi/core@1.11.2)(@emnapi/runtime@1.11.2)(@swc/helpers@0.5.23))(esbuild@0.27.2)(rollup@4.67.4)(vite@7.3.7(@types/node@24.3.0)(jiti@2.7.0)(less@4.4.1)(sass-embedded@1.90.0)(sass@1.90.0)(tsx@4.21.0)(yaml@2.9.0)):
     dependencies:
       '@jridgewell/remapping': 2.3.5
       '@rolldown/pluginutils': 1.0.1
@@ -11640,7 +11614,7 @@ snapshots:
       '@rspack/core': 1.4.11(@emnapi/core@1.11.2)(@emnapi/runtime@1.11.2)(@swc/helpers@0.5.23)
       esbuild: 0.27.2
       rollup: 4.67.4
-      vite: 7.3.7(@types/node@24.3.0)(jiti@2.7.0)(less@4.4.1)(sass-embedded@1.90.0)(sass@1.90.0)(terser@5.43.1)(tsx@4.21.0)(yaml@2.9.0)
+      vite: 7.3.7(@types/node@24.3.0)(jiti@2.7.0)(less@4.4.1)(sass-embedded@1.90.0)(sass@1.90.0)(tsx@4.21.0)(yaml@2.9.0)
 
   update-browserslist-db@1.3.4(browserslist@4.29.5):
     dependencies:
@@ -11690,18 +11664,18 @@ snapshots:
   varint@6.0.0:
     optional: true
 
-  vite-tsconfig-paths@5.1.4(typescript@5.9.2)(vite@7.3.7(@types/node@24.3.0)(jiti@2.7.0)(less@4.4.1)(sass-embedded@1.90.0)(sass@1.90.0)(terser@5.43.1)(tsx@4.21.0)(yaml@2.9.0)):
+  vite-tsconfig-paths@5.1.4(typescript@5.9.2)(vite@7.3.7(@types/node@24.3.0)(jiti@2.7.0)(less@4.4.1)(sass-embedded@1.90.0)(sass@1.90.0)(tsx@4.21.0)(yaml@2.9.0)):
     dependencies:
       debug: 4.4.1
       globrex: 0.1.2
       tsconfck: 3.1.6(typescript@5.9.2)
     optionalDependencies:
-      vite: 7.3.7(@types/node@24.3.0)(jiti@2.7.0)(less@4.4.1)(sass-embedded@1.90.0)(sass@1.90.0)(terser@5.43.1)(tsx@4.21.0)(yaml@2.9.0)
+      vite: 7.3.7(@types/node@24.3.0)(jiti@2.7.0)(less@4.4.1)(sass-embedded@1.90.0)(sass@1.90.0)(tsx@4.21.0)(yaml@2.9.0)
     transitivePeerDependencies:
       - supports-color
       - typescript
 
-  vite@7.3.7(@types/node@24.3.0)(jiti@2.7.0)(less@4.4.1)(sass-embedded@1.90.0)(sass@1.90.0)(terser@5.43.1)(tsx@4.21.0)(yaml@2.9.0):
+  vite@7.3.7(@types/node@24.3.0)(jiti@2.7.0)(less@4.4.1)(sass-embedded@1.90.0)(sass@1.90.0)(tsx@4.21.0)(yaml@2.9.0):
     dependencies:
       esbuild: 0.27.2
       fdir: 6.5.0(picomatch@4.0.7)
@@ -11716,14 +11690,13 @@ snapshots:
       less: 4.4.1
       sass: 1.90.0
       sass-embedded: 1.90.0
-      terser: 5.43.1
       tsx: 4.21.0
       yaml: 2.9.0
 
-  vitest@4.1.12(@types/node@24.3.0)(@vitest/coverage-v8@4.1.12)(jsdom@20.0.3)(vite@7.3.7(@types/node@24.3.0)(jiti@2.7.0)(less@4.4.1)(sass-embedded@1.90.0)(sass@1.90.0)(terser@5.43.1)(tsx@4.21.0)(yaml@2.9.0)):
+  vitest@4.1.12(@types/node@24.3.0)(@vitest/coverage-v8@4.1.12)(jsdom@20.0.3)(vite@7.3.7(@types/node@24.3.0)(jiti@2.7.0)(less@4.4.1)(sass-embedded@1.90.0)(sass@1.90.0)(tsx@4.21.0)(yaml@2.9.0)):
     dependencies:
       '@vitest/expect': 4.1.12
-      '@vitest/mocker': 4.1.12(vite@7.3.7(@types/node@24.3.0)(jiti@2.7.0)(less@4.4.1)(sass-embedded@1.90.0)(sass@1.90.0)(terser@5.43.1)(tsx@4.21.0)(yaml@2.9.0))
+      '@vitest/mocker': 4.1.12(vite@7.3.7(@types/node@24.3.0)(jiti@2.7.0)(less@4.4.1)(sass-embedded@1.90.0)(sass@1.90.0)(tsx@4.21.0)(yaml@2.9.0))
       '@vitest/pretty-format': 4.1.12
       '@vitest/runner': 4.1.12
       '@vitest/snapshot': 4.1.12
@@ -11740,7 +11713,7 @@ snapshots:
       tinyexec: 1.3.1
       tinyglobby: 0.2.15
       tinyrainbow: 3.2.0
-      vite: 7.3.7(@types/node@24.3.0)(jiti@2.7.0)(less@4.4.1)(sass-embedded@1.90.0)(sass@1.90.0)(terser@5.43.1)(tsx@4.21.0)(yaml@2.9.0)
+      vite: 7.3.7(@types/node@24.3.0)(jiti@2.7.0)(less@4.4.1)(sass-embedded@1.90.0)(sass@1.90.0)(tsx@4.21.0)(yaml@2.9.0)
       why-is-node-running: 2.3.0
     optionalDependencies:
       '@types/node': 24.3.0
